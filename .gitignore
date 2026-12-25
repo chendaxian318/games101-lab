@@ -1,0 +1,10 @@
+build*/
+.vs/
+*.user
+/.gdignore
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+*.exe
+*.obj
+*.pdb
